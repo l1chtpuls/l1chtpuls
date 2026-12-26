@@ -1,4 +1,4 @@
-# Hi, I'm Shylenien 👋
+# Hi, I'm L1chtpuls 👋
 
 Welcome to my GitHub profile. This is where I share projects, experiments, and ideas as I continue learning and building software.
 
@@ -34,9 +34,9 @@ Each project has a purpose: to learn, create, share, or solve a specific problem
 
 ## 📊 GitHub Statistics
 
-[![Hung Pham's GitHub stats](https://github-stats-extended.vercel.app/api?username=shylenien)](https://github.com/stats-organization/github-stats-extended)
+[![Hung Pham's GitHub stats](https://github-stats-extended.vercel.app/api?username=l1chtpuls)](https://github.com/stats-organization/github-stats-extended)
 
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=shylenien&layout=compact)](https://github.com/stats-organization/github-stats-extended)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=l1chtpuls&layout=compact)](https://github.com/stats-organization/github-stats-extended)
 
 ## 🤝 Let's Connect
 
